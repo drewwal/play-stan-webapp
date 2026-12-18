@@ -57,7 +57,7 @@ play-stan-webapp/
 ## Development
 
 ### Prerequisites
-- Node.js (v18+)
+- Node.js 26.15.1 or later in the 26.x series (Node.js 27 is not supported)
 - npm
 
 ### Setup
